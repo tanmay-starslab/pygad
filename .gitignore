@@ -41,3 +41,12 @@ venv
 
 # vscode
 settings.json
+
+# virtual environment
+.venv/*
+
+# dev container
+.devcontainer/*
+
+# dockerfile
+Dockerfile
